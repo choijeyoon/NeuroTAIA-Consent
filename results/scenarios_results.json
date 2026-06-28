@@ -1,0 +1,119 @@
+[
+  {
+    "id": "S01",
+    "desc": "Base case: permitted access",
+    "granted": true,
+    "reason": "All 8 dimensions passed",
+    "hash": "0x9c65e4c13eabc13306936f5afcdbfca0dabbb3f005310bb69986cf082d30c492",
+    "gas": "194682",
+    "elapsed_ms": 5043
+  },
+  {
+    "id": "S02",
+    "desc": "D1: Commercial use denied",
+    "granted": false,
+    "reason": "Commercial use not permitted",
+    "hash": "read-check",
+    "gas": "0",
+    "elapsed_ms": 0
+  },
+  {
+    "id": "S02",
+    "desc": "D1: Commercial use denied",
+    "granted": false,
+    "reason": "Commercial use not permitted",
+    "hash": "0x6a2c43b906fdb913408ded2874f5b36733a846093b28b30c465fdb8e70a40017",
+    "gas": "136987",
+    "elapsed_ms": 7290
+  },
+  {
+    "id": "S03",
+    "desc": "D2: Genetic linkage denied",
+    "granted": false,
+    "reason": "Genetic linkage not permitted",
+    "hash": "0xf03bcc1ed6ebf2343d9da1749dadba6aa59758f762cb5376da06a3da2b02b9b9",
+    "gas": "137038",
+    "elapsed_ms": 6751
+  },
+  {
+    "id": "S04",
+    "desc": "D3: ML training denied",
+    "granted": false,
+    "reason": "ML training use not permitted",
+    "hash": "0x920d3a219d9295ab4efe2ea1e2de9be42af0420afa6aac5fb9aaf14f4600c252",
+    "gas": "137078",
+    "elapsed_ms": 5106
+  },
+  {
+    "id": "S05",
+    "desc": "D4+D7: Cross-border denied (US)",
+    "granted": false,
+    "reason": "Cross-border transfer not permitted",
+    "hash": "0x2c2fb4f8c4b396e5dc678eba8b7d2a0e1ba849ac655b888a4ec56a1c2055e8b1",
+    "gas": "190374",
+    "elapsed_ms": 6190
+  },
+  {
+    "id": "S06",
+    "desc": "D5: Consent expired",
+    "granted": false,
+    "reason": "Cannot register with past expiry (contract rejects)",
+    "hash": "n/a",
+    "gas": "0",
+    "elapsed_ms": 0
+  },
+  {
+    "id": "S07",
+    "desc": "D6: Institution not in whitelist",
+    "granted": false,
+    "reason": "Institution not in allowed list",
+    "hash": "0xbff1a982a1a1988ff1516afd40f640fe56df540866f5ca68c9716219449238de",
+    "gas": "153760",
+    "elapsed_ms": 6012
+  },
+  {
+    "id": "S08",
+    "desc": "D8: Purpose mismatch",
+    "granted": false,
+    "reason": "Purpose does not match consent terms",
+    "hash": "0xc69e7398bdd767b74ac39f69da99d6cb4609fcd216f0d58d79b8a6a7b42642da",
+    "gas": "201245",
+    "elapsed_ms": 6021
+  },
+  {
+    "id": "S09",
+    "desc": "Revocation: access after revoke",
+    "granted": false,
+    "reason": "Consent revoked by owner",
+    "hash": "0xb7abc5b3cf5d84daaab511ed724b4df8f96dd80642b52aae1b84753a4f699fd1",
+    "gas": "132559",
+    "elapsed_ms": 6058
+  },
+  {
+    "id": "S10",
+    "desc": "Empty whitelist: permit all",
+    "granted": true,
+    "reason": "All dimensions passed (open access)",
+    "hash": "0x7559c116d6be946eb8a037ded8b448b721b36e2d6246d6a93d13b6e891a2edc9",
+    "gas": "179910",
+    "elapsed_ms": 6157
+  },
+  {
+    "id": "S11",
+    "desc": "Boundary: future expiry (not expired)",
+    "granted": true,
+    "reason": "Consent still valid",
+    "hash": "0xc8defde13a654b6e10a792fc50346ff2a635b9b922d125ba14450874f38687a1",
+    "gas": "145364",
+    "elapsed_ms": 5317
+  },
+  {
+    "id": "S12",
+    "desc": "Combined deny: revoked + multiple violations",
+    "granted": false,
+    "reason": "Consent revoked by owner (first-fail)",
+    "hash": "0x325a803bb6d8471e3c33ae6ff5f0ab1624b85e2309d9ec2bcf4360b4bee5eb32",
+    "gas": "153955",
+    "elapsed_ms": 6021
+  }
+]

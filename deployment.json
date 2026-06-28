@@ -1,0 +1,17 @@
+{
+  "network": "Polygon PoS Mainnet (Chain ID: 137)",
+  "deployer": "0x98401b7B92FCecE300f4660E0bb26A98165DD419",
+  "timestamp": "2026-03-30T02:39:56.290Z",
+  "gasPriceGwei": "50.00",
+  "token": {
+    "address": "0x2d1ba8cfa641e1f33af57f34f9c53c796347f4f9",
+    "txHash": "0x9b65db9c52a54a3622e5ff323928baad2145ab3c404c90d0a71ae6ac73f4247e",
+    "gasUsed": "621571"
+  },
+  "consent": {
+    "address": "0x6ff8883269590cb7b381ef7663bbd5a60825b8a2",
+    "txHash": "0x11543fa1198c5b8a5758ba27b1f51366108902c1d270897b3fdcfbfcd3cde505",
+    "gasUsed": "2617805",
+    "blockNumber": "84859179"
+  }
+}

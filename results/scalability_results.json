@@ -1,0 +1,20 @@
+{
+  "milestones": {
+    "100": {
+      "n": 100,
+      "totalGasUsed": "24479448",
+      "avgGasPerRegistration": "244794",
+      "minGas": 229849,
+      "maxGas": 249857,
+      "avgTimeMs": "5908",
+      "totalElapsedSec": "889.8",
+      "costPOL": "3.194506",
+      "balanceRemaining": 10.813803086365057
+    }
+  },
+  "config": {
+    "contract": "0x05627f831f1cd72ed33a3b43ac4be8e3cfe83cfb",
+    "deployer": "0x98401b7B92FCecE300f4660E0bb26A98165DD419",
+    "network": "Polygon PoS Mainnet"
+  }
+}
